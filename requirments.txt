@@ -1,0 +1,9 @@
+pandas 
+numpy 
+ta 
+yfinance 
+matplotlib 
+plotly 
+backtrader 
+streamlit
+
