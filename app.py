@@ -1,5 +1,10 @@
 import streamlit as st
 from methods import *
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 st.title('Stock Market Analysis Tool')
 
 ticker = st.selectbox('Select Stock', ['AAPL', 'GOOGL', 'TSLA'])
